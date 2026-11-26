@@ -1,0 +1,196 @@
+[2026-11-26 17:39:59] [INFO]: Connected to MongoDB for database seeding...
+[2026-11-26 17:39:59] [INFO]: Cleared existing users and pet listings.
+[2026-11-26 17:39:59] [INFO]: Seeded 6 users with leaderboard scores.
+[2026-11-26 17:39:59] [INFO]: Seeded 6 pet adoption & marketplace listings.
+[2026-11-26 17:41:13] [INFO]: Connected to MongoDB for database seeding...
+[2026-11-26 17:41:13] [INFO]: Cleared existing users and pet listings.
+[2026-11-26 17:41:13] [INFO]: Seeded 6 users with leaderboard scores.
+[2026-11-26 17:41:13] [INFO]: Seeded 6 pet adoption & marketplace listings.
+[2026-11-26 17:55:30] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 17:55:30] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 17:55:30] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 17:55:30] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 17:55:30] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 17:56:28] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 17:56:28] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 17:56:28] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 17:57:29] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 17:57:29] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 17:57:29] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 17:59:04] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 17:59:04] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 17:59:04] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 17:59:04] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 17:59:04] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 17:59:04] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 17:59:04] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 17:59:05] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:05:16] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:05:16] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:05:16] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:05:16] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 18:05:16] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 18:09:09] [INFO]: GET /api/v1/health 200 245 - 10.410 ms
+[2026-11-26 18:09:09] [INFO]: GET /favicon.ico 404 69 - 1.012 ms
+[2026-11-26 18:09:42] [INFO]: GET /api/v1/pets?page=1&limit=12 200 6121 - 128.392 ms
+[2026-11-26 18:09:42] [INFO]: GET /api/v1/pets?page=1&limit=12 304 - - 12.656 ms
+[2026-11-26 18:09:47] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog 200 2302 - 24.594 ms
+[2026-11-26 18:09:57] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Cat 200 2109 - 8.101 ms
+[2026-11-26 18:10:28] [INFO]: GET /api/v1/pets?page=1&limit=12&type=adoption&species=Cat 200 1176 - 25.524 ms
+[2026-11-26 18:10:31] [INFO]: GET /api/v1/pets?page=1&limit=12&type=marketplace&species=Cat 200 1105 - 8.463 ms
+[2026-11-26 18:10:33] [INFO]: GET /api/v1/users/leaderboard?page=1&limit=8&filter=all 200 2110 - 10.636 ms
+[2026-11-26 18:10:33] [INFO]: GET /api/v1/users/leaderboard?page=1&limit=8&filter=all 304 - - 7.371 ms
+[2026-11-26 18:10:35] [INFO]: GET /api/v1/pets?page=1&limit=12&type=marketplace&species=Cat 304 - - 7.841 ms
+[2026-11-26 18:10:36] [INFO]: GET /api/v1/pets?page=1&limit=12&type=adoption&species=Cat 304 - - 5.836 ms
+[2026-11-26 18:10:37] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Cat 304 - - 6.639 ms
+[2026-11-26 18:10:43] [INFO]: GET /api/v1/users/leaderboard?page=1&limit=8&filter=all 304 - - 3.685 ms
+[2026-11-26 18:10:43] [INFO]: GET /api/v1/users/leaderboard?page=1&limit=8&filter=all 304 - - 3.933 ms
+[2026-11-26 18:12:41] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Rabbit 200 1114 - 8.662 ms
+[2026-11-26 18:12:44] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Bird 200 1112 - 7.670 ms
+[2026-11-26 18:12:46] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Cat 304 - - 4.300 ms
+[2026-11-26 18:12:47] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog 304 - - 5.284 ms
+[2026-11-26 18:12:55] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog&search=l 200 2302 - 19.310 ms
+[2026-11-26 18:12:56] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog&search=li 200 173 - 17.531 ms
+[2026-11-26 18:12:57] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog&search=lio 200 173 - 3.331 ms
+[2026-11-26 18:12:57] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog&search=lion 200 173 - 3.392 ms
+[2026-11-26 18:12:57] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog&search=lion+ 200 173 - 3.702 ms
+[2026-11-26 18:12:59] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog&search=lion 304 - - 3.755 ms
+[2026-11-26 18:12:59] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog&search=lio 304 - - 4.332 ms
+[2026-11-26 18:13:00] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog&search=li 304 - - 3.738 ms
+[2026-11-26 18:13:00] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog&search=l 304 - - 5.978 ms
+[2026-11-26 18:13:01] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog 304 - - 6.271 ms
+[2026-11-26 18:13:18] [INFO]: GET /api/v1/pets?page=1&limit=12&type=adoption&species=Dog 200 1262 - 7.249 ms
+[2026-11-26 18:13:19] [INFO]: GET /api/v1/pets?page=1&limit=12&type=marketplace&species=Dog 200 1212 - 7.685 ms
+[2026-11-26 18:14:42] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:14:42] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:14:42] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:15:57] [INFO]: GET /api/v1/health 200 245 - 0.615 ms
+[2026-11-26 18:15:57] [INFO]: GET /favicon.ico 404 69 - 0.730 ms
+[2026-11-26 18:16:36] [INFO]: GET /api/v1/pets?page=1&limit=12 304 - - 4.894 ms
+[2026-11-26 18:16:36] [INFO]: GET /api/v1/pets?page=1&limit=12 304 - - 10.425 ms
+[2026-11-26 18:16:38] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog 304 - - 6.973 ms
+[2026-11-26 18:16:43] [INFO]: GET /api/v1/pets?page=1&limit=12&type=adoption&species=Dog 304 - - 8.265 ms
+[2026-11-26 18:16:45] [INFO]: GET /api/v1/pets?page=1&limit=12&type=marketplace&species=Dog 304 - - 4.959 ms
+[2026-11-26 18:16:47] [INFO]: GET /api/v1/pets?page=1&limit=12&type=adoption&species=Dog 304 - - 5.581 ms
+[2026-11-26 18:17:24] [INFO]: GET /api/v1/pets?page=1&limit=12&type=marketplace&species=Dog 304 - - 5.885 ms
+[2026-11-26 18:17:29] [INFO]: GET /api/v1/users/leaderboard?page=1&limit=8&filter=all 304 - - 4.476 ms
+[2026-11-26 18:17:29] [INFO]: GET /api/v1/users/leaderboard?page=1&limit=8&filter=all 304 - - 3.063 ms
+[2026-11-26 18:17:31] [INFO]: GET /api/v1/pets?page=1&limit=12&type=marketplace&species=Dog 304 - - 5.527 ms
+[2026-11-26 18:17:32] [INFO]: GET /api/v1/pets?page=1&limit=12&type=adoption&species=Dog 304 - - 9.636 ms
+[2026-11-26 18:17:33] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog 304 - - 6.058 ms
+[2026-11-26 18:19:45] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:19:45] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:19:45] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:21:49] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:21:49] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:21:49] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:21:49] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:21:49] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:21:49] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 18:21:49] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 18:21:49] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:21:50] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:21:50] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:21:50] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:23:09] [INFO]: GET /api/v1/pets?page=1&limit=12 200 6121 - 33.402 ms
+[2026-11-26 18:23:09] [INFO]: GET /api/v1/pets?page=1&limit=12 304 - - 9.103 ms
+[2026-11-26 18:23:33] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog 200 2302 - 7.512 ms
+[2026-11-26 18:23:35] [INFO]: GET /api/v1/pets?page=1&limit=12 304 - - 7.435 ms
+[2026-11-26 18:23:56] [INFO]: Provisioned new user: demo_user_uid_01@dofo.pet (demo_user_uid_01)
+[2026-11-26 18:23:56] [INFO]: POST /api/v1/users/sync 200 491 - 61.392 ms
+[2026-11-26 18:24:06] [INFO]: POST /api/v1/users/sync 200 491 - 4.735 ms
+[2026-11-26 18:24:32] [INFO]: GET /api/v1/pets?page=1&limit=12 304 - - 8.336 ms
+[2026-11-26 18:24:32] [INFO]: GET /api/v1/pets?page=1&limit=12 304 - - 9.033 ms
+[2026-11-26 18:27:17] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:27:17] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:27:17] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:27:17] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:27:17] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:27:17] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 18:27:17] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 18:27:17] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:27:17] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:27:17] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:27:17] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:46:27] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:46:27] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:46:27] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:46:27] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 18:46:27] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 18:48:13] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:48:13] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:48:13] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:48:13] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 18:48:13] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 18:50:39] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:50:39] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:50:39] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:50:39] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 18:50:39] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 18:50:56] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:50:56] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:50:56] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:50:56] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 18:50:56] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 18:51:25] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:51:26] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:51:26] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:51:44] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:51:44] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:51:44] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:53:43] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:53:43] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:53:43] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:53:46] [INFO]: GET /api/v1/pets?page=1&limit=12 200 6121 - 56.475 ms
+[2026-11-26 18:53:46] [INFO]: GET /api/v1/pets?page=1&limit=12 304 - - 14.617 ms
+[2026-11-26 18:53:52] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Dog 200 2302 - 10.588 ms
+[2026-11-26 18:54:00] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Cat 200 2109 - 6.167 ms
+[2026-11-26 18:54:03] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Bird 200 1112 - 7.649 ms
+[2026-11-26 18:54:04] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Rabbit 200 1114 - 5.416 ms
+[2026-11-26 18:54:06] [INFO]: GET /api/v1/pets?page=1&limit=12&type=adoption&species=Rabbit 200 1114 - 7.682 ms
+[2026-11-26 18:54:34] [INFO]: GET /api/v1/pets?page=1&limit=12&species=Rabbit 304 - - 6.664 ms
+[2026-11-26 18:56:48] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:56:49] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:56:49] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:56:49] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 18:56:49] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 18:59:59] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 18:59:59] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 18:59:59] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 18:59:59] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 18:59:59] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 19:00:18] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 19:00:18] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 19:00:19] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 19:00:19] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 19:00:19] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 19:01:36] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 19:01:36] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 19:01:36] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 19:01:36] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 19:01:36] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 19:01:49] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 19:01:49] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 19:01:49] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 19:01:49] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 19:01:49] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 22:05:34] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 22:05:34] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 22:05:34] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 22:05:34] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 22:05:34] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 22:05:55] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 22:05:56] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 22:05:56] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 22:05:56] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 22:05:56] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 22:43:30] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 22:43:30] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 22:43:30] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 22:43:30] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 22:43:30] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health
+[2026-11-26 22:43:34] [WARN]: Firebase Admin credentials not found or placeholder values used. Demo Auth mode will be available for development.
+[2026-11-26 22:43:34] [INFO]: Connecting to MongoDB at: mongodb://localhost:27017/dofo_db
+[2026-11-26 22:43:34] [INFO]: MongoDB Connected: localhost/dofo_db
+[2026-11-26 22:43:34] [INFO]: 🚀 DoFo REST API v1 running on http://localhost:5000
+[2026-11-26 22:43:34] [INFO]: 📡 Health-check available at http://localhost:5000/api/v1/health

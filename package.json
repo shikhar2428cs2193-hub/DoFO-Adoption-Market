@@ -1,0 +1,19 @@
+{
+  "name": "dofo-pet-adoption-and-marketplace",
+  "version": "1.0.0",
+  "description": "DoFo - Pet Adoption & Marketplace Full Stack Application",
+  "scripts": {
+    "dev": "node run-dev.js",
+    "seed": "npm --prefix backend run seed"
+  },
+  "keywords": [
+    "dofo",
+    "pet-adoption",
+    "marketplace",
+    "nodejs",
+    "express",
+    "mongodb",
+    "firebase",
+    "nextjs"
+  ]
+}
